@@ -1,0 +1,33 @@
+# Scheduled snapshot refresh: regenerates public/assets/data/snapshot.json from
+# the public GitHub API and commits it if it changed, so the page's
+# offline fallback never goes stale. Also runnable by hand from the
+# Actions tab. Uses the workflow's own GITHUB_TOKEN for rate limits
+# only; the data itself is public.
+name: update-data
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+      - name: Regenerate snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-snapshot.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet public/assets/data/snapshot.json; then
+            echo "snapshot unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/data/snapshot.json
+          git commit -m "Norma - Refresh GitHub data snapshot"
+          git push
