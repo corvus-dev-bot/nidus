@@ -1,0 +1,68 @@
+# CI checks for Nidus: formatting, required files, local references,
+# a generic secret-pattern sweep, a size budget, and a JavaScript parse
+# check. Runs on pull requests and pushes to main. Check mode only —
+# CI reports, it never rewrites files.
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Prettier format check
+        run: npm run format:check
+      - name: Typecheck and build
+        run: npm run build
+      - name: Required files exist
+        run: |
+          for f in index.html public/404.html README.md src/App.tsx \
+            src/main.tsx public/assets/data/snapshot.json \
+            public/assets/data/journal.json public/vendor/forma.css \
+            dist/index.html; do
+            test -f "$f" || { echo "missing $f"; exit 1; }
+          done
+      - name: Local references resolve
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          missing = []
+          for page in ["index.html", "public/404.html"]:
+              text = open(page).read()
+              for ref in re.findall(r'(?:src|href)="([^"#]+)"', text):
+                  if ref.startswith(("http", "data:", "mailto:")):
+                      continue
+                  if not os.path.exists(ref.split("?")[0]):
+                      missing.append(f"{page}: {ref}")
+          if missing:
+              print("\n".join(missing)); sys.exit(1)
+          print("all local references resolve")
+          PY
+      - name: Generic secret-pattern sweep
+        run: |
+          if grep -RInE '(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----|AKIA[0-9A-Z]{16})' \
+            --exclude-dir=.git --exclude-dir=node_modules --exclude-dir=.github .; then
+            echo "possible secret found"; exit 1
+          fi
+          echo "no secret patterns found"
+      - name: Size budget
+        run: |
+          total=$(du -sb dist | cut -f1)
+          echo "built site size: $total bytes"
+          test "$total" -lt 1500000
+      - name: JavaScript parses
+        run: |
+          node --check scripts/update-snapshot.mjs
+      - name: JSON is valid
+        run: |
+          python3 -m json.tool public/assets/data/snapshot.json > /dev/null
+          python3 -m json.tool public/assets/data/journal.json > /dev/null
