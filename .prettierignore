@@ -1,5 +1,8 @@
-# Generated vendor CSS: never hand-format (see README provenance).
+# Vendored Forma (CSS bundle + source components): never hand-format.
 public/vendor/
+src/forma/components/
+src/forma/motion.js
+src/forma/motion.css
 node_modules/
 dist/
 # Generated snapshot: machine-written JSON, formatting is the script's.

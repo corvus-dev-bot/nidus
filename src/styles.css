@@ -3,7 +3,7 @@
  *
  * Colours, type, spacing tokens and component styles come from
  * public/vendor/forma.css, loaded before this file so these rules win.
- * One accent (teal) on zinc; change colours via Forma tokens so dark
+ * One accent (saffron amber) on zinc; change colours via Forma tokens so dark
  * mode follows. Sections: base, header, stats, charts, directory,
  * activity lists, journal, footer. Touch targets at least 44px.
  */
@@ -43,7 +43,7 @@ main {
   padding: 16px;
 }
 .notice {
-  border: 1px solid #0d9488;
+  border: 1px solid #b45309;
   border-radius: 12px;
   padding: 12px 16px;
 }
@@ -117,7 +117,7 @@ h1 {
   font-size: 32px;
   font-weight: 700;
   line-height: 1.1;
-  color: #0d9488;
+  color: #b45309;
 }
 .stat-label {
   font-size: 13px;
@@ -250,7 +250,7 @@ h1 {
   display: block;
   height: 100%;
   border-radius: 7px;
-  background: #0d9488;
+  background: #b45309;
 }
 .size-value {
   font-variant-numeric: tabular-nums;
@@ -361,7 +361,7 @@ h1 {
   }
 }
 
-/* --- Controls: one teal accent, 44px targets ------------------------------ */
+/* --- Controls: one saffron amber accent, 44px targets ------------------------------ */
 .badge {
   display: inline-flex;
   align-items: center;
@@ -378,7 +378,7 @@ h1 {
   padding: 0 20px;
   border: none;
   border-radius: 12px;
-  background: #0d9488;
+  background: #b45309;
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -403,7 +403,7 @@ h1 {
   transition: transform 0.2s ease;
 }
 .switch.is-on {
-  background: #0d9488;
+  background: #b45309;
 }
 .switch.is-on .switch-knob {
   transform: translateX(24px);
@@ -455,7 +455,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #0d9488;
+  background: #b45309;
   color: #fff;
   font-size: 28px;
   font-weight: 700;
@@ -464,4 +464,76 @@ h1 {
   .switch-knob {
     transition: none;
   }
+}
+
+/* --- Corvi-style redesign (Forma-first) ---------------------------------- */
+/* One saffron-amber accent on zinc, matching The Corvi. Tokens first so
+   Forma components (Toggle, Segments, Badge, Accordion) follow. */
+:root {
+  --accent: #d97706;
+  --accent-ink: #fffbeb;
+  --accent-thumb: #fff;
+}
+:root[data-effective-mode="dark"] {
+  --accent: #f59e0b;
+  --accent-ink: #451a03;
+}
+/* Frosted chrome + rounded panels, like The Corvi's cards. */
+.panel {
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+}
+.hero-head {
+  margin-top: 8px;
+}
+main > section,
+main > .stats {
+  animation: forma-page 0.45s var(--forma-settle, ease) both;
+}
+main > section:nth-of-type(2) {
+  animation-delay: 0.05s;
+}
+main > section:nth-of-type(3) {
+  animation-delay: 0.1s;
+}
+main > section:nth-of-type(4) {
+  animation-delay: 0.15s;
+}
+.segments {
+  max-width: 420px;
+  margin: 0 0 14px;
+}
+.segments button {
+  min-height: 44px;
+  text-transform: capitalize;
+}
+.theme-control .switch {
+  min-height: 44px;
+  min-width: 52px;
+  justify-content: center;
+}
+.about-panel {
+  padding: 8px 20px 12px;
+}
+.about-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.about-panel .forma-accordion {
+  border-top: 1px solid var(--line);
+}
+.about-panel .forma-accordion > div > button {
+  min-height: 44px;
+}
+@media (prefers-reduced-motion: reduce) {
+  main > section,
+  main > .stats {
+    animation: none;
+  }
+}
+.forma-badge {
+  color: var(--ink);
 }

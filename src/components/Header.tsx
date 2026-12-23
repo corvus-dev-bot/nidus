@@ -16,7 +16,7 @@ interface HeaderProps {
 export const Header = ({ user, isDark, onThemeChange }: HeaderProps) => {
   const [avatarFailed, setAvatarFailed] = useState(false);
   return (
-    <header className="page-head">
+    <header className="page-head hero-head">
       <div className="title-row">
         {avatarFailed ? (
           <span className="avatar avatar-fallback" aria-hidden="true">

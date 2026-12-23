@@ -3,6 +3,7 @@
  * Owns theme state and the load state machine; feature components own
  * their local interaction state. One job: compose, not implement.
  */
+import { About } from "./components/About";
 import { Header } from "./components/Header";
 import { StatCards } from "./components/StatCards";
 import { StatusPage } from "./components/StatusPage";
@@ -57,6 +58,7 @@ export const App = () => {
       <ProjectDirectory repos={data.repos} />
       <Activity data={data} />
       <Journal journal={journal} />
+      <About />
       <footer className="page-foot muted">
         Data: {data.source === "live" ? "live GitHub API" : "bundled snapshot"}{" "}
         · updated {formatDate(data.generatedAt)} · React + Forma, built by Vite.

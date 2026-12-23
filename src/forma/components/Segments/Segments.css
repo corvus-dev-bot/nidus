@@ -1,0 +1,17 @@
+/* Vendored from Forma source (src/kit) so components share this app's single React copy. Do not hand-edit except documented adaptations; re-vendor from Forma to update. */
+.segments {
+  display: flex;
+  background: var(--soft);
+  padding: 4px;
+  border-radius: var(--pill);
+}
+.segments button {
+  font-size: 13px;
+  min-height: 32px;
+  padding: 0 10px;
+}
+@media (pointer: coarse) {
+  .segments button {
+    min-height: 44px;
+  }
+}

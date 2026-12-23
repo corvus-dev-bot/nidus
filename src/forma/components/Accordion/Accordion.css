@@ -1,0 +1,22 @@
+/* Vendored from Forma source (src/kit) so components share this app's single React copy. Do not hand-edit except documented adaptations; re-vendor from Forma to update. */
+.forma-accordion > div > button {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  padding: 14px 0;
+  font-weight: 600;
+}
+.forma-accordion > div + div {
+  border-top: 1px solid var(--line);
+}
+.forma-accordion-content {
+  padding-bottom: 16px;
+  color: var(--muted);
+}
+.forma-accordion > div > button[aria-expanded="true"] .forma-chevron {
+  transform: rotate(180deg);
+}

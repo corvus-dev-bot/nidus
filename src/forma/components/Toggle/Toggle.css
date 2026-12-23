@@ -1,0 +1,53 @@
+/* Vendored from Forma source (src/kit) so components share this app's single React copy. Do not hand-edit except documented adaptations; re-vendor from Forma to update. */
+.switch {
+  --toggle-width: 44px;
+  --toggle-height: 24px;
+  padding: 4px;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  border-radius: 999px;
+}
+.switch[data-size="sm"] {
+  --toggle-width: 36px;
+  --toggle-height: 20px;
+}
+.switch[data-size="lg"] {
+  --toggle-width: 60px;
+  --toggle-height: 32px;
+}
+.toggle-track {
+  width: var(--toggle-width);
+  height: var(--toggle-height);
+  padding: 2px;
+  border-radius: 999px;
+  background: var(--line);
+  box-shadow: inset 0 1px 3px #00000026;
+}
+.toggle-thumb {
+  display: block;
+  width: calc(var(--toggle-height) - 4px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white;
+  box-shadow: var(--thumb-shadow);
+}
+.switch[aria-checked="true"] .toggle-track {
+  background: var(--accent);
+}
+.switch[aria-checked="true"] .toggle-thumb {
+  background: var(--accent-thumb);
+  transform: translateX(calc(var(--toggle-width) - var(--toggle-height)));
+}
+.switch:focus-visible {
+  outline: none;
+}
+.switch:focus-visible .toggle-track {
+  outline: 2px solid color-mix(in srgb, var(--accent) 40%, var(--ink));
+  outline-offset: 2px;
+}
+@media (pointer: coarse) {
+  .switch {
+    min-height: 44px;
+  }
+}

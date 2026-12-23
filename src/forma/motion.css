@@ -1,0 +1,432 @@
+/* Forma motion layer, extracted verbatim from Forma src/kit/forma.css (shared motion + reduced-motion). No standalone motion.css exists in Forma; this is that layer, named clearly. Do not hand-edit. */
+/* Shared motion and reduced-motion behavior */
+:root {
+  --forma-settle: cubic-bezier(0.18, 0.84, 0.24, 1);
+  --forma-spring: cubic-bezier(0.22, 1.38, 0.42, 1);
+}
+@keyframes forma-focus {
+  from {
+    opacity: 0;
+    filter: blur(5px);
+    translate: 0 8px;
+  }
+}
+@keyframes forma-page {
+  from {
+    opacity: 0.22;
+    translate: 0 var(--forma-rise, 6px);
+  }
+}
+@keyframes forma-pop {
+  from {
+    opacity: 0;
+    scale: 0.3;
+  }
+  65% {
+    opacity: 1;
+    scale: 1.14;
+  }
+}
+@keyframes forma-settle {
+  from {
+    opacity: 0;
+    scale: 0.94;
+    translate: 0 5px;
+  }
+}
+@keyframes forma-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes forma-slide {
+  from {
+    transform: translateX(var(--forma-x)) scaleX(var(--forma-ratio));
+  }
+  48% {
+    transform: translateX(calc(var(--forma-x) * 0.45)) scaleX(1.18);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes forma-sheet {
+  from {
+    translate: 0 100%;
+  }
+}
+@keyframes forma-sheet-exit {
+  to {
+    translate: 0 100%;
+    opacity: 0;
+  }
+}
+@keyframes forma-dialog-exit {
+  to {
+    opacity: 0;
+    scale: 0.96;
+    translate: 0 6px;
+  }
+}
+@keyframes forma-hide {
+  to {
+    opacity: 0;
+  }
+}
+
+.forma-track {
+  isolation: isolate;
+  position: relative;
+}
+.forma-track > button {
+  position: relative;
+}
+.forma-track > button:has(> .forma-indicator) {
+  background: transparent;
+  color: var(--on-active, Canvas);
+  border-color: transparent;
+}
+.forma-indicator {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: -1;
+  transform-origin: left center;
+  background: var(--active, CanvasText);
+}
+
+.forma-fold {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+.forma-fold > div {
+  min-height: 0;
+  overflow: hidden;
+}
+.forma-fold[data-open="false"] {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still="true"]) {
+    .forma-page {
+      animation: forma-page 260ms var(--forma-settle);
+    }
+    .forma-focus {
+      animation: forma-focus 280ms var(--forma-settle);
+    }
+    .forma-pop {
+      animation: forma-pop 310ms var(--forma-settle);
+    }
+    .forma-fade {
+      animation: forma-fade 180ms ease-out;
+    }
+    .forma-settle {
+      animation: forma-settle 260ms var(--forma-settle);
+    }
+    [data-forma-entry="pending"]:not(:focus-within) {
+      opacity: 0;
+    }
+    [data-forma-entry="visible"] {
+      animation: forma-focus 330ms var(--forma-settle) var(--forma-delay, 0ms)
+        backwards;
+    }
+    .forma-indicator[data-slide="true"] {
+      animation: forma-slide 280ms cubic-bezier(0.19, 0.92, 0.24, 1.04);
+    }
+    [data-forma-action],
+    .forma-track > button,
+    .forma-press {
+      transition:
+        scale 260ms var(--forma-spring),
+        background-color 180ms,
+        color 180ms,
+        border-color 180ms;
+    }
+    [data-forma-action]:enabled:active,
+    .forma-track > button:enabled:active,
+    .forma-press:enabled:active {
+      transition-duration: 80ms;
+      scale: var(--perch-press, 0.96);
+    }
+    .forma-surface {
+      transition:
+        background-color 200ms,
+        border-color 200ms;
+    }
+    .toggle-thumb {
+      transition:
+        transform 280ms var(--forma-spring),
+        scale 220ms var(--forma-spring);
+    }
+    .switch:active .toggle-thumb {
+      scale: var(--perch-stretch, 1.2) 1;
+    }
+    .forma-choice:enabled:active {
+      scale: var(--perch-press, 0.96);
+    }
+    .forma-chevron {
+      transition: transform 280ms var(--forma-settle);
+    }
+    .forma-fold {
+      transition:
+        grid-template-rows 260ms var(--forma-settle),
+        opacity 260ms var(--forma-settle),
+        visibility 0s;
+    }
+    .forma-fold[data-open="false"] {
+      transition:
+        grid-template-rows 155ms ease-in,
+        opacity 155ms ease-in,
+        visibility 0s 155ms;
+    }
+    .forma-dialog[open] {
+      animation: forma-sheet 340ms var(--forma-settle);
+    }
+    .forma-dialog[open]::backdrop {
+      animation: forma-fade 220ms ease-out;
+    }
+    .forma-dialog[open][data-closing="true"] {
+      animation: forma-sheet-exit 200ms ease-in both;
+    }
+    .forma-dialog[open][data-closing="true"]::backdrop {
+      animation: forma-hide 200ms ease-in both;
+    }
+    @media (min-width: 800px) {
+      .forma-page {
+        --forma-rise: 10px;
+        animation-duration: 320ms;
+      }
+      .forma-dialog[open] {
+        animation: forma-settle 280ms var(--forma-settle);
+      }
+      .forma-dialog[open][data-closing="true"] {
+        animation-name: forma-dialog-exit;
+      }
+    }
+    @media (hover: hover) {
+      .forma-spin-hover svg,
+      .forma-nudge-hover svg {
+        transition: transform 260ms var(--forma-settle);
+      }
+      .forma-spin-hover:enabled:hover svg {
+        transform: rotate(100deg);
+      }
+      .forma-nudge-hover:enabled:hover svg {
+        transform: translateX(2px);
+      }
+    }
+  }
+}
+
+@keyframes forma-compact {
+  from {
+    opacity: 0.2;
+    scale: 1.12 0.94;
+  }
+}
+@keyframes forma-tooltip {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still="true"]) .forma-compact {
+    animation: forma-compact 220ms var(--forma-settle);
+  }
+  :root:not([data-still="true"]) .forma-tooltip {
+    animation: forma-tooltip 180ms ease-out;
+  }
+}
+
+@keyframes forma-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@keyframes forma-pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still="true"]) .forma-loading > span {
+    animation: forma-spin 0.85s linear infinite;
+  }
+  :root:not([data-still="true"]) .forma-skeleton span {
+    animation: forma-pulse 1.6s ease-in-out infinite;
+  }
+}
+
+/* Directional panel changes and one-shot action feedback */
+@keyframes forma-forward {
+  from {
+    opacity: 0;
+    transform: translateX(var(--forma-distance, 28px));
+  }
+}
+@keyframes forma-back {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--forma-distance, 28px)));
+  }
+}
+@keyframes forma-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.89);
+  }
+}
+@keyframes forma-wipe {
+  from {
+    clip-path: inset(0 100% 0 0 round var(--radius));
+  }
+  to {
+    clip-path: inset(0 0 0 0 round var(--radius));
+  }
+}
+@keyframes forma-shake {
+  20% {
+    translate: -6px 0;
+  }
+  40% {
+    translate: 5px 0;
+  }
+  60% {
+    translate: -3px 0;
+  }
+  80% {
+    translate: 2px 0;
+  }
+}
+@keyframes forma-confirm {
+  0% {
+    scale: 0.92;
+    opacity: 0.4;
+  }
+  55% {
+    scale: 1.06;
+  }
+  82% {
+    scale: 0.99;
+  }
+}
+@keyframes forma-ring {
+  from {
+    box-shadow: 0 0 0 0 var(--accent);
+  }
+  to {
+    box-shadow: 0 0 0 12px transparent;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still="true"]) {
+    :is(.forma-forward, .forma-back, .forma-zoom, .forma-wipe) {
+      animation-duration: var(--forma-duration, 300ms);
+      animation-timing-function: var(--forma-settle);
+    }
+    .forma-forward {
+      animation-name: forma-forward;
+    }
+    .forma-back {
+      animation-name: forma-back;
+    }
+    .forma-zoom {
+      animation-name: forma-zoom;
+    }
+    .forma-wipe {
+      animation-name: forma-wipe;
+    }
+    .forma-shake {
+      animation: forma-shake var(--forma-duration, 340ms) ease-in-out;
+    }
+    .forma-confirm {
+      animation: forma-confirm var(--forma-duration, 380ms) ease-out;
+    }
+    .forma-ring {
+      animation: forma-ring var(--forma-duration, 580ms) ease-out;
+    }
+  }
+}
+
+[data-design="Frosted"]
+  :is(
+    .panel,
+    .card,
+    .forma-nav,
+    .forma-tools,
+    .forma-menu,
+    dialog.forma-dialog
+  ) {
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  backdrop-filter: blur(24px) saturate(135%);
+  border-color: color-mix(in srgb, var(--ink) 15%, transparent);
+  color: var(--ink);
+  --muted: color-mix(in srgb, var(--ink) 82%, var(--surface));
+}
+@supports not (backdrop-filter: blur(1px)) {
+  [data-design="Frosted"]
+    :is(
+      .panel,
+      .card,
+      .forma-nav,
+      .forma-tools,
+      .forma-menu,
+      dialog.forma-dialog
+    ) {
+    background: var(--surface);
+  }
+}
+@media (prefers-reduced-transparency: reduce),
+  (prefers-contrast: more),
+  (forced-colors: active) {
+  [data-design="Frosted"]
+    :is(
+      .panel,
+      .card,
+      .forma-nav,
+      .forma-tools,
+      .forma-menu,
+      dialog.forma-dialog
+    ) {
+    background: var(--surface);
+    backdrop-filter: none;
+    border-color: var(--edge);
+  }
+}
+.forma-nav {
+  touch-action: pan-y pinch-zoom;
+}
+.forma-nav[data-sticky] {
+  top: calc(10px + env(safe-area-inset-top));
+}
+@media (width<800px) {
+  .forma-dialog-title {
+    position: relative;
+    touch-action: none;
+    user-select: none;
+    cursor: grab;
+    padding-top: 12px;
+  }
+  .forma-dialog-title:before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: calc(50% - 18px);
+    width: 36px;
+    height: 4px;
+    border-radius: 8px;
+    background: var(--edge);
+  }
+  .forma-search input {
+    font-size: 16px;
+  }
+  .forma-search-clear {
+    width: 44px;
+    height: 44px;
+  }
+}

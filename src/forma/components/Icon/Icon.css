@@ -1,0 +1,9 @@
+/* Vendored from Forma source (src/kit) so components share this app's single React copy. Do not hand-edit except documented adaptations; re-vendor from Forma to update. */
+.forma-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+.forma-icon-filled [fill="none"] {
+  fill: currentColor;
+}

@@ -1,0 +1,9 @@
+/* Vendored from Forma source (src/kit) so components share this app's single React copy. Do not hand-edit except documented adaptations; re-vendor from Forma to update. */
+.forma-badge {
+  display: inline-block;
+  background: var(--tint);
+  border-radius: var(--pill);
+  padding: 4px 12px;
+  font-weight: 600;
+  font-size: 13px;
+}

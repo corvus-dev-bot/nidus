@@ -1,16 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- Nidus mark: three eggs in a nest, drawn as simple shapes so it stays
-       legible at favicon size. Accent teal matches the page accent. -->
-  <circle cx="50" cy="50" r="48" fill="#27272a" />
-  <ellipse cx="36" cy="46" rx="10" ry="13" fill="#fafafa" />
-  <ellipse cx="55" cy="42" rx="10" ry="13" fill="#5eead4" />
-  <ellipse cx="68" cy="50" rx="9" ry="12" fill="#d4d4d8" />
-  <path d="M18 58 Q50 86 82 58 L76 74 Q50 92 24 74 Z" fill="#0d9488" />
-  <path
-    d="M24 64 Q50 80 76 64"
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  role="img"
+  aria-label="Nidus"
+>
+  <title>Nidus</title>
+  <!-- Corvus emblem, simplified for favicon sizes: cream ground, red sun
+       disc, knotwork ring, black three-legged raven in profile. -->
+  <circle cx="32" cy="32" r="32" fill="#F6EBD7" />
+  <circle
+    cx="32"
+    cy="32"
+    r="30.5"
     fill="none"
-    stroke="#134e4a"
-    stroke-width="4"
-    stroke-linecap="round"
+    stroke="#BE1E2D"
+    stroke-width="2"
   />
+  <!-- Knotwork ring, suggested with a bold dashed braid -->
+  <circle
+    cx="32"
+    cy="32"
+    r="27.5"
+    fill="none"
+    stroke="#BE1E2D"
+    stroke-width="3"
+    stroke-dasharray="4.2 2.6"
+  />
+  <!-- Red sun disc -->
+  <circle cx="33" cy="32" r="22" fill="#BE1E2D" />
+  <!-- Raven: raised wing left, head in profile right, tail low-left -->
+  <path
+    fill="#111318"
+    d="M11 7 L21 19 L17.5 9.5 L26 20 L24 11 L31 22
+    C34 20 38 19.5 42 20.5 L50 21.5 L59 26 L50.5 28.5
+    C49 32 47.5 35 45.5 37.5 C43 42 38.5 45.5 33 46.5
+    L20 50 L24.5 44.5 L12 48.5 L19 41.5 L10 40
+    C14 36 17 32 18.5 27.5 L9.5 26 L16 21.5 L8.5 17 Z"
+  />
+  <!-- Eye -->
+  <circle cx="46.5" cy="24" r="1.7" fill="#BE1E2D" />
+  <!-- Three legs (Yatagarasu), bold strokes with simple feet -->
+  <g
+    fill="none"
+    stroke="#111318"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M27 46 L24.5 54 M20.5 54.5 L24.5 54 L28 55.5" />
+    <path d="M34 46.5 L34 55 M30 55.5 L34 55 L38 55.5" />
+    <path d="M41 44 L44.5 52.5 M41 53.5 L44.5 52.5 L48 54" />
+  </g>
 </svg>

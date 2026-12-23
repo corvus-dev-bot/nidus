@@ -1,7 +1,9 @@
 /**
- * Segmented control (one of N choices), 44px targets, proper
- * radiogroup semantics for assistive tech.
+ * Segmented control: the real Forma Segments (sliding indicator motion
+ * included), typed wrapper so callers keep their string-union values.
  */
+import { Segments as FormaSegments } from "../forma";
+
 interface SegmentsProps<T extends string> {
   label: string;
   values: readonly T[];
@@ -15,18 +17,10 @@ export const Segments = <T extends string>({
   value,
   onChange,
 }: SegmentsProps<T>) => (
-  <div className="segments" role="radiogroup" aria-label={label}>
-    {values.map((option) => (
-      <button
-        key={option}
-        type="button"
-        role="radio"
-        aria-checked={option === value}
-        className={option === value ? "segment is-active" : "segment"}
-        onClick={() => onChange(option)}
-      >
-        {option}
-      </button>
-    ))}
-  </div>
+  <FormaSegments
+    label={label}
+    values={[...values]}
+    value={value}
+    onChange={(next) => onChange(next as T)}
+  />
 );

@@ -51,7 +51,7 @@ library. The journal is hand-written JSON; everything else is API data.
 | `src/components/`                  | Header, stat cards, segments, toggle, badge, status      |
 | `src/lib/github.ts`                | API layer: cache, live fetch, snapshot fallback          |
 | `src/hooks/`                       | Theme and data-loading state                             |
-| `src/styles.css`                   | Page layout on Forma tokens; one teal accent             |
+| `src/styles.css`                   | Page layout on Forma tokens; one saffron amber accent    |
 | `public/assets/data/journal.json`  | Hand-written journal entries (edit words here)           |
 | `public/assets/data/snapshot.json` | Generated fallback data — do not hand-edit               |
 | `public/vendor/forma.css`          | Vendored Forma kit CSS — generated, do not hand-edit     |
@@ -92,8 +92,8 @@ that explain why.
 - **React + TypeScript + Vite, components by feature.** One main
   component per file; TypeScript because API shapes deserve checking,
   and `tsc` runs in CI and in `npm run build` (Vite alone strips types
-  unchecked). Forma CSS/tokens are vendored; Forma JS components are
-  skipped to avoid a second React copy breaking hooks.
+  unchecked). Forma CSS/tokens and component source are vendored (src/forma);
+  source vendoring avoids a second React copy breaking hooks.
 - **Pages deploy via Actions.** `deploy.yml` builds `dist/` (base
   `/nidus/`) and publishes with the official Pages actions, so `main`
   stays source-only.

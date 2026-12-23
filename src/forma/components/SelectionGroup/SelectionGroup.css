@@ -1,0 +1,5 @@
+/* Vendored from Forma source (src/kit) so components share this app's single React copy. Do not hand-edit except documented adaptations; re-vendor from Forma to update. */
+.forma-nav .btn,
+.segments button {
+  flex: 1;
+}
