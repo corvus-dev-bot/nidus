@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-23T06:06:54.976Z",
+  "source": "snapshot",
+  "user": {
+    "login": "corvus-dev-bot",
+    "name": null,
+    "avatarUrl": "https://avatars.githubusercontent.com/u/372563523?v=4",
+    "htmlUrl": "https://github.com/corvus-dev-bot",
+    "bio": null,
+    "publicRepos": 1,
+    "followers": 0,
+    "following": 0,
+    "createdAt": "2026-12-23T03:22:37Z"
+  },
+  "repos": [
+    {
+      "name": "the-corvi",
+      "description": null,
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi",
+      "homepage": "https://corvus-dev-bot.github.io/the-corvi/",
+      "language": "HTML",
+      "sizeKb": 1732,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "topics": [],
+      "defaultBranch": "main",
+      "createdAt": "2026-12-23T03:55:49Z",
+      "updatedAt": "2026-12-23T04:15:44Z",
+      "pushedAt": "2026-12-23T06:02:05Z",
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "commits": [
+    {
+      "repo": "the-corvi",
+      "sha": "5ca1dd0",
+      "message": "Norma - Add CI checks workflow",
+      "date": "2026-12-23T05:57:19Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/commit/5ca1dd069c5aef33dbc2ce4f1dc19259424d822e"
+    },
+    {
+      "repo": "the-corvi",
+      "sha": "1121c03",
+      "message": "Norma + Ferrus - Split vendored Forma bundle and shrink page assets (#1)",
+      "date": "2026-12-23T05:25:59Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/commit/1121c03125af7aa256ff5ced056d43063f0b6f9d"
+    },
+    {
+      "repo": "the-corvi",
+      "sha": "84cda7a",
+      "message": "Norma + Ferrus + Pictor - Add favicon and Which crow game",
+      "date": "2026-12-23T04:15:39Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/commit/84cda7ae696302dfa6d407f9a523759ad5a7efa8"
+    },
+    {
+      "repo": "the-corvi",
+      "sha": "bc98afa",
+      "message": "[Norma + Ferrus + Pictor] - Add The Corvi page",
+      "date": "2026-12-23T03:56:15Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/commit/bc98afa1a1c29bcb9467ff6201cc0321bcb086d2"
+    },
+    {
+      "repo": "the-corvi",
+      "sha": "f6542ef",
+      "message": "Initial commit",
+      "date": "2026-12-23T03:56:13Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/commit/f6542efab610b9fd3742f2127b68980f97f2af2a"
+    }
+  ],
+  "issues": [
+    {
+      "repo": "the-corvi",
+      "number": 2,
+      "title": "Norma - Add CI checks workflow",
+      "state": "closed",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/pull/2",
+      "createdAt": "2026-12-23T05:47:28Z",
+      "updatedAt": "2026-12-23T06:02:05Z",
+      "labels": []
+    },
+    {
+      "repo": "the-corvi",
+      "number": 1,
+      "title": "Norma - Split vendored Forma bundle and shrink page assets",
+      "state": "closed",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/pull/1",
+      "createdAt": "2026-12-23T04:51:35Z",
+      "updatedAt": "2026-12-23T05:40:13Z",
+      "labels": []
+    }
+  ],
+  "releases": [
+    {
+      "repo": "the-corvi",
+      "tag": "v1.0",
+      "name": "v1.0",
+      "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi/releases/tag/v1.0",
+      "publishedAt": "2026-12-23T06:01:58Z",
+      "prerelease": false
+    }
+  ],
+  "events": [
+    {
+      "type": "ReleaseEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T06:01:58Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:57:20Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:47:28Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:26:00Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T04:51:35Z"
+    }
+  ]
+}

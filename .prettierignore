@@ -1,0 +1,11 @@
+# Generated vendor CSS: never hand-format (see README provenance).
+public/vendor/
+node_modules/
+dist/
+# Generated snapshot: machine-written JSON, formatting is the script's.
+public/assets/data/snapshot.json
+# Config files Prettier has no parser for.
+.editorconfig
+.gitignore
+.gitattributes
+.prettierignore

@@ -1,0 +1,46 @@
+<!doctype html>
+<!--
+  Nidus page shell. Vite builds src/main.tsx into this page; visible
+  content is React components under src/. Forma CSS loads first so page
+  rules win. The inline theme script runs before first paint so the
+  saved appearance never flashes.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Nidus — a GitHub command center: repositories, commits, issues, releases and development activity, with charts and a journal."
+    />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%assets/favicon.svg" />
+    <title>Nidus — GitHub command center</title>
+    <link rel="stylesheet" href="%BASE_URL%vendor/forma.css" />
+    <script>
+      /* Apply saved appearance before first paint: no theme flash. */
+      (() => {
+        const saved = localStorage.getItem("nidus.theme");
+        const dark =
+          saved === "dark" ||
+          (saved !== "light" &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.effectiveMode = dark
+          ? "dark"
+          : "light";
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      ><p style="padding: 40px 20px">
+        Nidus needs JavaScript to fetch and chart GitHub activity.
+      </p></noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

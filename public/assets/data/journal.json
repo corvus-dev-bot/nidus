@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "body": "Built this command center with Forma: live GitHub API data with a bundled snapshot fallback, hand-rolled SVG charts, a searchable project directory, and this journal. Automation does the tending — a scheduled workflow refreshes the snapshot, CI checks every change — so the page stays current without anyone remembering to update it.",
+      "date": "2026-12-23",
+      "repo": "nidus",
+      "title": "Nidus: a nest for the numbers"
+    },
+    {
+      "body": "The first CI run went red and caught a bug in its own link-check step (os.exists instead of os.path.exists). Fixed, re-run green in 13 seconds, merged. A check that can fail is a check worth having.",
+      "date": "2026-12-23",
+      "repo": "the-corvi",
+      "title": "CI earns its keep on day one"
+    },
+    {
+      "body": "Split hand-written code from the vendored Forma bundle, moved crow data to JSON, const instead of var, Prettier everywhere hand-written, comments that explain why. Shipped weight down 63%, exact 360px light and dark verified, branch protection on main, tagged v1.0 as the known-good rollback point.",
+      "date": "2026-12-23",
+      "repo": "the-corvi",
+      "title": "The Corvi v1.0"
+    },
+    {
+      "body": "Corvus and nine crows, each with a job — a small static page with a dark toggle, group filter, and a Which crow? game, published through GitHub Pages. The start of building in public.",
+      "date": "2026-12-22",
+      "repo": "the-corvi",
+      "title": "First page, first push"
+    }
+  ],
+  "intro": "Notes from building in public, newest first. Entries are hand-written in assets/data/journal.json; everything else on this page comes from the GitHub API.",
+  "title": "Development journal"
+}

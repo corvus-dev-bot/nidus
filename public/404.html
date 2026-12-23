@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- Nidus 404 page. Pages serves this at any nested path, so asset
+     URLs are absolute under /nidus/; theme script mirrors index.html. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/nidus/assets/favicon.svg" />
+    <title>Not in this nest — Nidus</title>
+    <link rel="stylesheet" href="/nidus/vendor/forma.css" />
+    <script>
+      (() => {
+        const saved = localStorage.getItem("nidus.theme");
+        const dark =
+          saved === "dark" ||
+          (saved !== "light" &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.effectiveMode = dark
+          ? "dark"
+          : "light";
+      })();
+    </script>
+  </head>
+  <body>
+    <main style="max-width: 920px; margin: 0 auto; padding: 40px 20px">
+      <h1>404</h1>
+      <p>That twig is not in this nest.</p>
+      <p><a href="/nidus/">Back to the command center</a></p>
+    </main>
+  </body>
+</html>
