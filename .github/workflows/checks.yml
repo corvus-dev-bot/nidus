@@ -31,17 +31,35 @@ jobs:
             dist/index.html; do
             test -f "$f" || { echo "missing $f"; exit 1; }
           done
+      # Check the built pages, not the Vite sources: source refs like
+      # %BASE_URL%... and /src/main.tsx only become real paths after the
+      # build, which prefixes them with the /nidus/ Pages base. Strip
+      # that base and resolve each ref inside dist/, so a genuinely
+      # missing asset still fails.
       - name: Local references resolve
         run: |
           python3 - <<'PY'
           import os, re, sys
+          BASE = "/nidus/"
           missing = []
-          for page in ["index.html", "public/404.html"]:
+          for page in ["dist/index.html", "dist/404.html"]:
               text = open(page).read()
               for ref in re.findall(r'(?:src|href)="([^"#]+)"', text):
                   if ref.startswith(("http", "data:", "mailto:")):
                       continue
-                  if not os.path.exists(ref.split("?")[0]):
+                  path = ref.split("?")[0]
+                  if path == BASE.rstrip("/"):
+                      path = "index.html"
+                  elif path.startswith(BASE):
+                      path = path[len(BASE):] or "index.html"
+                  elif path.startswith("/"):
+                      missing.append(f"{page}: {ref} (outside {BASE} base)")
+                      continue
+                  else:
+                      path = os.path.normpath(
+                          os.path.join(os.path.dirname(page), path))
+                      path = os.path.relpath(path, "dist")
+                  if not os.path.exists(os.path.join("dist", path)):
                       missing.append(f"{page}: {ref}")
           if missing:
               print("\n".join(missing)); sys.exit(1)
