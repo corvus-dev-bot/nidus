@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:06:54.976Z",
+  "generatedAt": "2026-12-24T07:15:51.325Z",
   "source": "snapshot",
   "user": {
     "login": "corvus-dev-bot",
@@ -7,32 +7,187 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/372563523?v=4",
     "htmlUrl": "https://github.com/corvus-dev-bot",
     "bio": null,
-    "publicRepos": 1,
+    "publicRepos": 3,
     "followers": 0,
     "following": 0,
     "createdAt": "2026-12-23T03:22:37Z"
   },
   "repos": [
     {
+      "name": "corvi-stack",
+      "description": "Corvi Stack — phone-first React + TypeScript starter template with 105 live components, premium motion, CI guardrails and guides.",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack",
+      "homepage": "https://corvus-dev-bot.github.io/corvi-stack/",
+      "language": "TypeScript",
+      "sizeKb": 514,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 1,
+      "topics": [],
+      "defaultBranch": "main",
+      "createdAt": "2026-12-23T22:00:33Z",
+      "updatedAt": "2026-12-24T00:44:15Z",
+      "pushedAt": "2026-12-24T02:12:24Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nidus",
+      "description": "Nidus — a GitHub command center: repositories, commits, issues, releases and activity.",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus",
+      "homepage": "https://corvus-dev-bot.github.io/nidus/",
+      "language": "TypeScript",
+      "sizeKb": 164,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "topics": [],
+      "defaultBranch": "main",
+      "createdAt": "2026-12-23T06:13:06Z",
+      "updatedAt": "2026-12-23T06:32:22Z",
+      "pushedAt": "2026-12-23T06:31:46Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "name": "the-corvi",
       "description": null,
       "htmlUrl": "https://github.com/corvus-dev-bot/the-corvi",
       "homepage": "https://corvus-dev-bot.github.io/the-corvi/",
-      "language": "HTML",
-      "sizeKb": 1732,
+      "language": "JavaScript",
+      "sizeKb": 1729,
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
       "topics": [],
       "defaultBranch": "main",
       "createdAt": "2026-12-23T03:55:49Z",
-      "updatedAt": "2026-12-23T04:15:44Z",
+      "updatedAt": "2026-12-23T06:26:03Z",
       "pushedAt": "2026-12-23T06:02:05Z",
       "archived": false,
       "fork": false
     }
   ],
   "commits": [
+    {
+      "repo": "corvi-stack",
+      "sha": "e27c200",
+      "message": "Ferrus + Norma - Apply visual review fixes and add visual CI checks",
+      "date": "2026-12-24T02:09:54Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/e27c200bf9002a8ba68c5b38b7360df6a92b780e"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "f22013e",
+      "message": "Norma + Ferrus - Responsive redesign and Forma-like nav",
+      "date": "2026-12-24T01:21:57Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/f22013ee1a6dff37ffa1ef1a5ff87fd3ed95f5ce"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "cae708c",
+      "message": "Norma - Add favicon and clear mobile drag handle",
+      "date": "2026-12-23T22:43:11Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/cae708c977545a57b0eb76fcbd3022fdaa9d1971"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "907d5c1",
+      "message": "Norma - Add CI and Pages workflows",
+      "date": "2026-12-23T22:11:09Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/907d5c190695e54d7ae60f4273372ab734101c2e"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "1877039",
+      "message": "Norma - Add CI and Pages workflows",
+      "date": "2026-12-23T22:10:40Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/18770396ac3ea4d236f137dd6ab7a2fc01518077"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "804c3ae",
+      "message": "Norma - Detail code comments",
+      "date": "2026-12-23T22:09:16Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/804c3ae8836adc3b81e693ea586bed372d7d7b59"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "ebf518b",
+      "message": "Norma + Ferrus - Complete catalogue, project tree and MIT license",
+      "date": "2026-12-23T22:04:09Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/ebf518be07a9b1630ac79c8d553c87f24bf7ef6c"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "03b6930",
+      "message": "Norma - Add local saves, catalogue and guides",
+      "date": "2026-12-23T22:03:45Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/03b69308a9f6da45979311eacfac839d004ae0af"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "3f693a0",
+      "message": "Ferrus + Norma - Scaffold Corvi Stack starter",
+      "date": "2026-12-23T22:03:35Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/3f693a074a22fd42f54a14203d18dc40153b1b59"
+    },
+    {
+      "repo": "corvi-stack",
+      "sha": "d25857e",
+      "message": "Initial commit",
+      "date": "2026-12-23T22:03:32Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/commit/d25857eeb96030092c630b5130cf025b5309b369"
+    },
+    {
+      "repo": "nidus",
+      "sha": "f6c36ae",
+      "message": "Norma + Ferrus + Pictor - Redesign Nidus in The Corvi Forma style",
+      "date": "2026-12-23T06:31:45Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/f6c36aec1e6b50f96afb923ea7b341931a4b49b6"
+    },
+    {
+      "repo": "nidus",
+      "sha": "0b449af",
+      "message": "Norma - Fix local reference check for Vite paths",
+      "date": "2026-12-23T06:25:25Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/0b449af33772bc9703f656e3c140780e0477a0cb"
+    },
+    {
+      "repo": "nidus",
+      "sha": "59e46d5",
+      "message": "Norma - Add scheduled data refresh workflow",
+      "date": "2026-12-23T06:19:26Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/59e46d559c2c4ef68bf826d145bc37f9e0ad501e"
+    },
+    {
+      "repo": "nidus",
+      "sha": "52403ab",
+      "message": "Norma - Add Pages deploy workflow",
+      "date": "2026-12-23T06:19:02Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/52403ab0c1e76b29651ede7f65afdeb9f9bcf6fb"
+    },
+    {
+      "repo": "nidus",
+      "sha": "0574e44",
+      "message": "Norma - Add CI checks workflow",
+      "date": "2026-12-23T06:18:16Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/0574e44ddf03132b7d71273fe0c93ee5e82bd36e"
+    },
+    {
+      "repo": "nidus",
+      "sha": "880b918",
+      "message": "Norma + Ferrus - Add Nidus GitHub command center",
+      "date": "2026-12-23T06:14:10Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/880b9188b4bef2841ea10d3b7b87045e6ddec096"
+    },
+    {
+      "repo": "nidus",
+      "sha": "294ff84",
+      "message": "Initial commit",
+      "date": "2026-12-23T06:14:08Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/294ff841d16d578e31ae30c73a87f427e86c0519"
+    },
     {
       "repo": "the-corvi",
       "sha": "5ca1dd0",
@@ -71,6 +226,53 @@
   ],
   "issues": [
     {
+      "repo": "corvi-stack",
+      "number": 1,
+      "title": "Bump typescript from 6.0.3 to 7.1.2",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/1",
+      "createdAt": "2026-12-23T22:04:58Z",
+      "updatedAt": "2026-12-24T02:12:25Z",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 4,
+      "title": "Ferrus + Norma - Apply visual review fixes and add visual CI checks",
+      "state": "closed",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/4",
+      "createdAt": "2026-12-24T02:01:43Z",
+      "updatedAt": "2026-12-24T02:09:55Z",
+      "labels": []
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 3,
+      "title": "Norma - Responsive redesign and Forma-like nav",
+      "state": "closed",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/3",
+      "createdAt": "2026-12-24T01:19:12Z",
+      "updatedAt": "2026-12-24T01:21:58Z",
+      "labels": []
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 2,
+      "title": "Norma - Add missing favicon",
+      "state": "closed",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/2",
+      "createdAt": "2026-12-23T22:23:40Z",
+      "updatedAt": "2026-12-23T22:43:12Z",
+      "labels": []
+    },
+    {
       "repo": "the-corvi",
       "number": 2,
       "title": "Norma - Add CI checks workflow",
@@ -104,6 +306,121 @@
     }
   ],
   "events": [
+    {
+      "type": "PushEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T01:21:59Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T01:18:23Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:25:26Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T02:09:54Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T02:01:43Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T01:21:58Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T01:19:12Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:14:09Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T03:56:16Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T03:56:14Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-23T22:43:12Z"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-23T22:23:40Z"
+    },
+    {
+      "type": "DeleteEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T06:02:05Z"
+    },
+    {
+      "type": "DeleteEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:40:13Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:23:11Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:22:58Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T04:49:06Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:19:27Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:19:03Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:18:16Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:46:58Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:26:01Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T04:15:41Z"
+    },
     {
       "type": "ReleaseEvent",
       "repo": "the-corvi",
