@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:15:51.325Z",
+  "generatedAt": "2026-12-25T07:17:19.084Z",
   "source": "snapshot",
   "user": {
     "login": "corvus-dev-bot",
@@ -13,6 +13,24 @@
     "createdAt": "2026-12-23T03:22:37Z"
   },
   "repos": [
+    {
+      "name": "nidus",
+      "description": "Nidus — a GitHub command center: repositories, commits, issues, releases and activity.",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus",
+      "homepage": "https://corvus-dev-bot.github.io/nidus/",
+      "language": "TypeScript",
+      "sizeKb": 167,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "topics": [],
+      "defaultBranch": "main",
+      "createdAt": "2026-12-23T06:13:06Z",
+      "updatedAt": "2026-12-23T06:32:22Z",
+      "pushedAt": "2026-12-24T07:15:52Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "name": "corvi-stack",
       "description": "Corvi Stack — phone-first React + TypeScript starter template with 105 live components, premium motion, CI guardrails and guides.",
@@ -28,24 +46,6 @@
       "createdAt": "2026-12-23T22:00:33Z",
       "updatedAt": "2026-12-24T00:44:15Z",
       "pushedAt": "2026-12-24T02:12:24Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "nidus",
-      "description": "Nidus — a GitHub command center: repositories, commits, issues, releases and activity.",
-      "htmlUrl": "https://github.com/corvus-dev-bot/nidus",
-      "homepage": "https://corvus-dev-bot.github.io/nidus/",
-      "language": "TypeScript",
-      "sizeKb": 164,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "topics": [],
-      "defaultBranch": "main",
-      "createdAt": "2026-12-23T06:13:06Z",
-      "updatedAt": "2026-12-23T06:32:22Z",
-      "pushedAt": "2026-12-23T06:31:46Z",
       "archived": false,
       "fork": false
     },
@@ -69,6 +69,13 @@
     }
   ],
   "commits": [
+    {
+      "repo": "nidus",
+      "sha": "12c3a61",
+      "message": "Norma - Refresh GitHub data snapshot",
+      "date": "2026-12-24T07:15:51Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/12c3a61d29712b823bce3ea862705c8cb46829a0"
+    },
     {
       "repo": "corvi-stack",
       "sha": "e27c200",
@@ -306,6 +313,31 @@
     }
   ],
   "events": [
+    {
+      "type": "CreateEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-23T22:03:34Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "corvi-stack",
+      "createdAt": "2026-12-24T02:01:08Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:31:47Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nidus",
+      "createdAt": "2026-12-23T06:14:11Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "the-corvi",
+      "createdAt": "2026-12-23T05:18:59Z"
+    },
     {
       "type": "PushEvent",
       "repo": "corvi-stack",
