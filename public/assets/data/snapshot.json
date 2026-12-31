@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:17:18.385Z",
+  "generatedAt": "2026-12-31T07:21:03.193Z",
   "source": "snapshot",
   "user": {
     "login": "corvus-dev-bot",
@@ -14,12 +14,30 @@
   },
   "repos": [
     {
+      "name": "corvi-stack",
+      "description": "Corvi Stack — phone-first React + TypeScript starter template with 105 live components, premium motion, CI guardrails and guides.",
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack",
+      "homepage": "https://corvus-dev-bot.github.io/corvi-stack/",
+      "language": "TypeScript",
+      "sizeKb": 670,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 10,
+      "topics": [],
+      "defaultBranch": "main",
+      "createdAt": "2026-12-23T22:00:33Z",
+      "updatedAt": "2026-12-24T00:44:15Z",
+      "pushedAt": "2026-12-30T23:40:37Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "name": "nidus",
       "description": "Nidus — a GitHub command center: repositories, commits, issues, releases and activity.",
       "htmlUrl": "https://github.com/corvus-dev-bot/nidus",
       "homepage": "https://corvus-dev-bot.github.io/nidus/",
       "language": "TypeScript",
-      "sizeKb": 173,
+      "sizeKb": 174,
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
@@ -27,25 +45,7 @@
       "defaultBranch": "main",
       "createdAt": "2026-12-23T06:13:06Z",
       "updatedAt": "2026-12-23T06:32:22Z",
-      "pushedAt": "2026-12-29T07:29:37Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "corvi-stack",
-      "description": "Corvi Stack — phone-first React + TypeScript starter template with 105 live components, premium motion, CI guardrails and guides.",
-      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack",
-      "homepage": "https://corvus-dev-bot.github.io/corvi-stack/",
-      "language": "TypeScript",
-      "sizeKb": 514,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 1,
-      "topics": [],
-      "defaultBranch": "main",
-      "createdAt": "2026-12-23T22:00:33Z",
-      "updatedAt": "2026-12-24T00:44:15Z",
-      "pushedAt": "2026-12-24T02:12:24Z",
+      "pushedAt": "2026-12-30T07:17:19Z",
       "archived": false,
       "fork": false
     },
@@ -69,6 +69,13 @@
     }
   ],
   "commits": [
+    {
+      "repo": "nidus",
+      "sha": "77960d7",
+      "message": "Norma - Refresh GitHub data snapshot",
+      "date": "2026-12-30T07:17:18Z",
+      "htmlUrl": "https://github.com/corvus-dev-bot/nidus/commit/77960d7a2d62d1a8f8d6a77053aaf6e7a4996ec1"
+    },
     {
       "repo": "nidus",
       "sha": "bd8880b",
@@ -267,6 +274,132 @@
     }
   ],
   "issues": [
+    {
+      "repo": "corvi-stack",
+      "number": 13,
+      "title": "Bump minimatch from 11.0.22 to 11.0.31",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/13",
+      "createdAt": "2026-12-30T23:40:38Z",
+      "updatedAt": "2026-12-30T23:40:38Z",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 12,
+      "title": "Bump @fontsource-variable/bricolage-grotesque from 5.3.2 to 6.0.1",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/12",
+      "createdAt": "2026-12-30T11:45:21Z",
+      "updatedAt": "2026-12-30T11:45:23Z",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 11,
+      "title": "Bump @fontsource-variable/instrument-sans from 5.3.1 to 6.0.0",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/11",
+      "createdAt": "2026-12-30T11:45:14Z",
+      "updatedAt": "2026-12-30T11:45:15Z",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 10,
+      "title": "Bump vite from 8.4.5 to 8.4.6 in the minor-and-patch group",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/10",
+      "createdAt": "2026-12-30T11:45:02Z",
+      "updatedAt": "2026-12-30T11:45:03Z",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 9,
+      "title": "Bump actions/checkout from 4 to 7",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/9",
+      "createdAt": "2026-12-30T11:44:38Z",
+      "updatedAt": "2026-12-30T11:44:40Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 8,
+      "title": "Bump actions/configure-pages from 5 to 6",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/8",
+      "createdAt": "2026-12-30T11:44:35Z",
+      "updatedAt": "2026-12-30T11:44:36Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 7,
+      "title": "Bump actions/setup-node from 4 to 7",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/7",
+      "createdAt": "2026-12-30T11:44:33Z",
+      "updatedAt": "2026-12-30T11:44:34Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 6,
+      "title": "Bump actions/upload-pages-artifact from 3 to 5",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/6",
+      "createdAt": "2026-12-30T11:44:29Z",
+      "updatedAt": "2026-12-30T11:44:30Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "repo": "corvi-stack",
+      "number": 5,
+      "title": "Bump actions/deploy-pages from 4 to 5",
+      "state": "open",
+      "isPullRequest": true,
+      "htmlUrl": "https://github.com/corvus-dev-bot/corvi-stack/pull/5",
+      "createdAt": "2026-12-30T11:44:26Z",
+      "updatedAt": "2026-12-30T11:44:27Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
     {
       "repo": "corvi-stack",
       "number": 1,
